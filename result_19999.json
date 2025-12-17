@@ -1,0 +1,22 @@
+{
+  "C:\\Users\\HP\\Downloads\\19999X0.ep.mp3": {
+    "primary_language": "kan",
+    "confidence": 0.7747896313667297,
+    "all_predictions": [
+      [
+        "kan",
+        0.7747896313667297
+      ],
+      [
+        "hin",
+        0.08060925453901291
+      ],
+      [
+        "urd",
+        0.044685181230306625
+      ]
+    ],
+    "status": "success",
+    "file_name": "19999X0.ep.mp3"
+  }
+}

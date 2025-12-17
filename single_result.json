@@ -1,0 +1,22 @@
+{
+  "C:\\Users\\HP\\Downloads\\TR6395685 (1).mp3": {
+    "primary_language": "pus",
+    "confidence": 0.7111213766038418,
+    "all_predictions": [
+      [
+        "pus",
+        0.7111213766038418
+      ],
+      [
+        "fas",
+        0.24007253907620907
+      ],
+      [
+        "tgk",
+        0.029528452704350155
+      ]
+    ],
+    "status": "success",
+    "file_name": "TR6395685 (1).mp3"
+  }
+}

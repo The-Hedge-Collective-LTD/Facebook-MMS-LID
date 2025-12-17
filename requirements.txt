@@ -1,0 +1,22 @@
+# MMS Language Detection Requirements
+# Core ML libraries
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Utilities
+numpy>=1.24.0
+pathlib2>=2.3.7
+typing-extensions>=4.5.0
+
+# Optional: for better performance
+# Install CUDA version of PyTorch if you have GPU:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# For development/testing
+pytest>=7.0.0
